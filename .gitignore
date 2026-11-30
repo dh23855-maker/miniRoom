@@ -1,0 +1,12 @@
+.env
+.env.*
+node_modules/
+__pycache__/
+.venv/
+.DS_Store
+.vscode/
+.idea/
+
+# CX 보고서 원본은 올리지 않는다 (README.md만 포함)
+docs/00_source/*
+!docs/00_source/README.md
